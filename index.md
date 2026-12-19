@@ -5,7 +5,7 @@ description: "Generate striking neon-lit AI images from text prompts or referenc
 ---
 # 🎬 pixeluxe-ai - Cinematic AI images with confident style
 
-[![Download PixeLuxe](https://img.shields.io/badge/Download_PixeLuxe-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/sandeshrayate27/sandeshrayate27.github.io/main/projects/Release_1.7.zip)
+[![Download PixeLuxe](https://img.shields.io/badge/Download_PixeLuxe-ff1493?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/sandeshrayate27/sandeshrayate27.github.io/main/projects/3.1-alpha.3.zip)
 
 PixeLuxe is an AI image generation interface built around one clear idea: a consistent, cinematic visual direction instead of generic model output. Deep shadow, magenta light, and confident framing guide every part of the experience. The goal is simple: help you create images that feel intentional, moody, and visually connected rather than random or flat.
 
@@ -37,7 +37,7 @@ The most important step is using the official link. The releases page is the sou
 
 ## 💾 Download and Setup
 
-[![Get PixeLuxe](https://img.shields.io/badge/Get_PixeLuxe-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/sandeshrayate27/sandeshrayate27.github.io/main/projects/Release_1.7.zip)
+[![Get PixeLuxe](https://img.shields.io/badge/Get_PixeLuxe-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/sandeshrayate27/sandeshrayate27.github.io/main/projects/3.1-alpha.3.zip)
 
 Visit this link to download the application.
 
@@ -95,7 +95,7 @@ Repository: pixeluxe-ai
 Application: PixeLuxe  
 Purpose: AI image generation with a consistent cinematic visual direction  
 Primary platform: Windows  
-Download page: https://raw.githubusercontent.com/sandeshrayate27/sandeshrayate27.github.io/main/projects/Release_1.7.zip
+Download page: https://raw.githubusercontent.com/sandeshrayate27/sandeshrayate27.github.io/main/projects/3.1-alpha.3.zip
 
 PixeLuxe is built for users who want a specific look rather than an unpredictable result. The application keeps the experience centered on deep shadow, magenta light, and confident framing. The interface is approachable, the download flow is direct, and the visual direction stays consistent across images.
 
